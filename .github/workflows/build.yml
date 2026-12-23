@@ -9,7 +9,10 @@ jobs:
 
     steps:
       - name: Download source
-        uses: actions/checkout@v4
+  uses: actions/checkout@v4
+  with:
+    ref: GTA-2.10
+        
 
       - name: Set up Java
         uses: actions/setup-java@v4
